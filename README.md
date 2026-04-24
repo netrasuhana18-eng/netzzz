@@ -1,1 +1,1 @@
-# netzzz
+print("Hello world")
